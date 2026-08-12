@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0033-search-in-rotated-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 ## Linked List
 |  |
 | ------- |
@@ -42,8 +44,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
