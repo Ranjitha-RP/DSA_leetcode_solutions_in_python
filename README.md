@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0238-product-of-array-except-self) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0287-find-the-duplicate-number) |
 ## Hash Table
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0033-search-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0240-search-a-2d-matrix-ii) |
 ## Counting
 |  |
 | ------- |
@@ -106,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0238-product-of-array-except-self) |
+## Matrix
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
