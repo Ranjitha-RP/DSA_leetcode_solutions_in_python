@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0033-search-in-rotated-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0056-merge-intervals) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
 | [0287-find-the-duplicate-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0287-find-the-duplicate-number) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Bit Manipulation
@@ -133,4 +136,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
