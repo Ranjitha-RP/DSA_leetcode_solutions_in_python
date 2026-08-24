@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
 | [0287-find-the-duplicate-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0287-find-the-duplicate-number) |
 ## Recursion
@@ -144,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
