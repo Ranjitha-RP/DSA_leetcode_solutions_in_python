@@ -4,8 +4,21 @@ class Solution(object):
         :type s: str
         :rtype: bool
         """
-        palindrome=[p.lower() for p in s if p.isalnum()]
-        return palindrome ==palindrome[::-1]
+        st=0
+        end=len(s)-1
+        while (st<end):
+            while st<end and not (s[st].isalnum()):
+                st+=1
+            
+            while st<end and not (s[end].isalnum()):
+                end-=1
+            
+            if s[st].lower()!=s[end].lower():
+                return False
+            st+=1
+            end-=1
+            
+        return True
 
 
 
