@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -149,4 +151,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
