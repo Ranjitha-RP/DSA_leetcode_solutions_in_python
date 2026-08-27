@@ -159,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0443-string-compression) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
