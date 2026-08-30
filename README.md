@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0206-reverse-linked-list) |
+| [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0009-palindrome-number) |
+| [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
 | ------- |
@@ -182,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
