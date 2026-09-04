@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -216,4 +218,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0051-n-queens) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
