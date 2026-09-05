@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1470-shuffle-the-array) |
+| [1929-concatenation-of-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0054-spiral-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1929-concatenation-of-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1929-concatenation-of-array) |
 ## Ternary Search
 |  |
 | ------- |
