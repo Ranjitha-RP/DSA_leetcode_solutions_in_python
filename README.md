@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1929-concatenation-of-array) |
 | [2596-check-knight-tour-configuration](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2596-check-knight-tour-configuration) |
 ## Hash Table
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0240-search-a-2d-matrix-ii) |
+| [1672-richest-customer-wealth](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1672-richest-customer-wealth) |
 | [2596-check-knight-tour-configuration](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2596-check-knight-tour-configuration) |
 ## Quicksort
 |  |
