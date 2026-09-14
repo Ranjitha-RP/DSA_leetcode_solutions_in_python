@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1470-shuffle-the-array) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## String Matching
 |  |
 | ------- |
