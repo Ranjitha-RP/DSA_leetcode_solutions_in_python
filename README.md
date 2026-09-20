@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0443-string-compression) |
 | [0771-jewels-and-stones](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1678-goal-parser-interpretation) |
