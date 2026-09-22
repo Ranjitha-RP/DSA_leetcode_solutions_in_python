@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0496-next-greater-element-i) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
