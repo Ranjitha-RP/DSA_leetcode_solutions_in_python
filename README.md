@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
+| [0225-implement-stack-using-queues](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0496-next-greater-element-i) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Monotonic Stack
@@ -294,9 +295,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0387-first-unique-character-in-a-string) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0014-longest-common-prefix) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
