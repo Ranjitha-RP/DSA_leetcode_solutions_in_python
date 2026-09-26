@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0067-add-binary) |
+| [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1389-create-target-array-in-the-given-order) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1920-build-array-from-permutation) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0387-first-unique-character-in-a-string) |
+| [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
 | [0443-string-compression](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0443-string-compression) |
 | [0771-jewels-and-stones](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1678-goal-parser-interpretation) |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0268-missing-number) |
+| [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## String Matching
