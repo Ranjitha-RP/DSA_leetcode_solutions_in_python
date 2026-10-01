@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2596-check-knight-tour-configuration](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2596-check-knight-tour-configuration) |
 ## Hash Table
 |  |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2596-check-knight-tour-configuration](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2596-check-knight-tour-configuration) |
 ## Ternary Search
 |  |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1678-goal-parser-interpretation) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Math
 |  |
 | ------- |
