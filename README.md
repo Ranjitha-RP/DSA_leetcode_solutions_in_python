@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0572-subtree-of-another-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0572-subtree-of-another-tree) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0145-binary-tree-postorder-traversal) |
+| [0572-subtree-of-another-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0572-subtree-of-another-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0145-binary-tree-postorder-traversal) |
+| [0572-subtree-of-another-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -364,4 +367,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0145-binary-tree-postorder-traversal) |
+| [0572-subtree-of-another-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0572-subtree-of-another-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
