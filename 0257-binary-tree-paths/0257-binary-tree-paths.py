@@ -10,22 +10,40 @@ class Solution(object):
         :type root: Optional[TreeNode]
         :rtype: List[str]
         """
-        result=[]
+        # result=[]
 
-        def dfs(node,path):
+        # def dfs(node,path):
+        #     if node is None:
+        #         return 
+        #     path+=str(node.val)
+
+        #     if node.left is None and node.right is None:
+        #         result.append(path)
+        #         return
+
+        #     path+="->"
+
+        #     dfs(node.left,path)
+        #     dfs(node.right,path)
+        # dfs(root,"")
+        # return result
+
+        result=[]
+        path=[]
+
+        def dfs(node):
             if node is None:
                 return 
-            path+=str(node.val)
-
+            
+            path.append(str(node.val))
             if node.left is None and node.right is None:
-                result.append(path)
-                return
-
-            path+="->"
-
-            dfs(node.left,path)
-            dfs(node.right,path)
-        dfs(root,"")
+                result.append("->".join(path))
+            else:
+                dfs(node.left)
+                dfs(node.right)
+            
+            path.pop()
+        dfs(root)
         return result
         
         
