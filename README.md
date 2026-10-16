@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0090-subsets-ii) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0118-pascals-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0136-single-number) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0013-roman-to-integer) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0217-contains-duplicate) |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0053-maximum-subarray) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0240-search-a-2d-matrix-ii) |
 ## Counting
@@ -380,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0173-binary-search-tree-iterator) |
@@ -393,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0173-binary-search-tree-iterator) |
