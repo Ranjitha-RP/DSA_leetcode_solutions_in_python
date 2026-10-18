@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0540-single-element-in-a-sorted-array) |
+| [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0704-binary-search) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0496-next-greater-element-i) |
+| [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0414-third-maximum-number) |
+| [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -182,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0387-first-unique-character-in-a-string) |
+| [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -447,4 +451,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0219-contains-duplicate-ii) |
+| [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 <!---LeetCode Topics End-->
