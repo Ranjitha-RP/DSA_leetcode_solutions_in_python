@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0496-next-greater-element-i) |
+| [0506-relative-ranks](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0540-single-element-in-a-sorted-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0414-third-maximum-number) |
+| [0506-relative-ranks](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0506-relative-ranks) |
 | [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0506-relative-ranks](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Depth-First Search
 |  |
