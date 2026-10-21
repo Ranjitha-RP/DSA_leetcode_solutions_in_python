@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
