@@ -321,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0598-range-addition-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2235-add-two-integers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2235-add-two-integers) |
 ## String Matching
 |  |
 | ------- |
