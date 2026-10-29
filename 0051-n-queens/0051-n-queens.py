@@ -50,10 +50,3 @@ class Solution(object):
                     board[row][col]='.'
         Nqueens(board,0,n,ans)
         return ans
-
-      
-        
-
-
-
-        
