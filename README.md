@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1672-richest-customer-wealth) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1920-build-array-from-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0455-assign-cookies) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Recursion
 |  |
 | ------- |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Sorting
 |  |
 | ------- |
@@ -250,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1480-running-sum-of-1d-array) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Matrix
 |  |
 | ------- |
