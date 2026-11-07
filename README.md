@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0228-summary-ranges) |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0412-fizz-buzz) |
@@ -523,4 +525,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0976-largest-perimeter-triangle) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
