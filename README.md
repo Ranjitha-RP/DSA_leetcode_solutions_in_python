@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1389-create-target-array-in-the-given-order) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0367-valid-perfect-square) |
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0258-add-digits) |
 ## Primality Test
 |  |
 | ------- |
