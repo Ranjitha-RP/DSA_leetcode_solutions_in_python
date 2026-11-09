@@ -369,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2235-add-two-integers) |
+| [2652-sum-multiples](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2652-sum-multiples) |
 ## String Matching
 |  |
 | ------- |
