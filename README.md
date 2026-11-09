@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Pigeonhole Principle
 |  |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2235-add-two-integers) |
 ## String Matching
 |  |
