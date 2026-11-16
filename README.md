@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0819-most-common-word) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0976-largest-perimeter-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0976-largest-perimeter-triangle) |
+| [0977-squares-of-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1200-minimum-absolute-difference) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0455-assign-cookies) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0977-squares-of-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Recursion
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0976-largest-perimeter-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0976-largest-perimeter-triangle) |
+| [0977-squares-of-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1200-minimum-absolute-difference) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
