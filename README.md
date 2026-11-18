@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Recursion
 |  |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Sorting
 |  |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1385-find-the-distance-value-between-two-arrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
