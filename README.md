@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0540-single-element-in-a-sorted-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0594-longest-harmonious-subsequence) |
 | [0598-range-addition-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0598-range-addition-ii) |
+| [0605-can-place-flowers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0704-binary-search) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0605-can-place-flowers) |
 | [0976-largest-perimeter-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0976-largest-perimeter-triangle) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Prefix Sum
