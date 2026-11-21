@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1480-running-sum-of-1d-array) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1672-richest-customer-wealth](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1672-richest-customer-wealth) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1920-build-array-from-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1920-build-array-from-permutation) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
