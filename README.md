@@ -324,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2596-check-knight-tour-configuration](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2596-check-knight-tour-configuration) |
+| [3360-stone-removal-game](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/3360-stone-removal-game) |
 ## Ternary Search
 |  |
 | ------- |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2235-add-two-integers) |
 | [2652-sum-multiples](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2652-sum-multiples) |
+| [3360-stone-removal-game](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/3360-stone-removal-game) |
 ## String Matching
 |  |
 | ------- |
