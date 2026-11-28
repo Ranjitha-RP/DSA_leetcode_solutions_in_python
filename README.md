@@ -374,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0771-jewels-and-stones) |
 | [0819-most-common-word](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1189-maximum-number-of-balloons](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1678-goal-parser-interpretation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1678-goal-parser-interpretation) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0598-range-addition-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0976-largest-perimeter-triangle) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2235-add-two-integers) |
@@ -592,4 +594,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0204-count-primes) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
