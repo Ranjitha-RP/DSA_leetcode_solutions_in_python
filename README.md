@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0455-assign-cookies) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0844-backspace-string-compare](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
+| [0844-backspace-string-compare](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0844-backspace-string-compare) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1389-create-target-array-in-the-given-order) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1920-build-array-from-permutation) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0496-next-greater-element-i) |
+| [0844-backspace-string-compare](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Monotonic Stack
@@ -374,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0771-jewels-and-stones](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0771-jewels-and-stones) |
 | [0819-most-common-word](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0819-most-common-word) |
+| [0844-backspace-string-compare](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0844-backspace-string-compare) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1071-greatest-common-divisor-of-strings) |
