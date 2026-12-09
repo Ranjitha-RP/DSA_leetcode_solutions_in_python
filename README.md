@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0645-set-mismatch](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0645-set-mismatch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
 | [0443-string-compression](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0443-string-compression) |
@@ -408,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0367-valid-perfect-square) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0509-fibonacci-number) |
