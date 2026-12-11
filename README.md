@@ -619,4 +619,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1071-greatest-common-divisor-of-strings) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
