@@ -389,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1678-goal-parser-interpretation](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1678-goal-parser-interpretation) |
+| [1844-replace-all-digits-with-characters](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Math
