@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0078-subsets) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Ranjitha-RP/DSA_leetcode_solutions_in_python/tree/master/0605-can-place-flowers) |
